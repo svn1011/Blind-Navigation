@@ -1,4 +1,4 @@
-# Blind-Navigation
+# A Robust Assistive Vision-based Navigation Mechanism for the Visually Impaired Community using Computer Perception and AI
 
 ## Installation of Prerquisites
 1. Install Python 3.9
