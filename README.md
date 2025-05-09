@@ -7,8 +7,3 @@
    * pip install --upgrade wheel
 3. Use the Requirement.txt to install the libraries using the following line
    * pip install -r requirements.txt
-
-## Use of YOLOv5
-1. Open the directory where the file is
-2. use the following line of code
-   * python3 detect.py --weights yolov5s.pt --source 0
